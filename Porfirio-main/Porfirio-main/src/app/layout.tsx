@@ -14,8 +14,8 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Porfirio Jimenez - Portfolio",
-  description: "Results-driven engineer who builds scrapers, automations, and ML-powered tools that remove manual work and surface insights fast.",
+  title: "Jaslynn Jimenez - Healthcare Operations Professional",
+  description: "Creative and results-driven healthcare professional with expertise in marketing coordination, accreditation management, and clinical operations.",
 };
 
 export default function RootLayout({

@@ -63,7 +63,7 @@ export default function Contact() {
             Get In Touch
           </h2>
           <p className="text-lg text-muted max-w-2xl mx-auto">
-            Let&apos;s discuss how my 30+ years of restaurant operations experience can benefit your organization.
+            Let&apos;s connect and discuss how my healthcare operations and marketing expertise can benefit your organization.
           </p>
         </motion.div>
 

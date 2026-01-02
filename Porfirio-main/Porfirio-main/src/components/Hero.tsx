@@ -28,12 +28,12 @@ export default function Hero() {
             transition={{ duration: 0.8 }}
             className="order-2 lg:order-1"
           >
-            <div className="relative aspect-[3/4] bg-surface rounded-lg overflow-hidden border border-surface">
+            <div className="relative aspect-[3/4] bg-surface rounded-lg overflow-hidden border border-accent/20 shadow-lg">
               <Image
                 src="/logos/IMG_9074.jpg"
-                alt="Porfirio Jimenez"
+                alt="Jaslynn Jimenez"
                 fill
-                className="object-cover grayscale"
+                className="object-cover"
                 priority
               />
             </div>

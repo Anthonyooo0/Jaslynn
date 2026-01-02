@@ -1,14 +1,14 @@
 export const siteConfig = {
-  name: "Porfirio Jimenez",
-  role: "Senior Restaurant Operations Executive",
-  location: "New York Metropolitan Area",
-  email: "tjjimenezooo946@gmail.com",
-  phone: "917-209-5495",
-  tagline: "20+ Years Leading Fine Dining, Corporate Dining & Hotel F&B | Fortune 500 Experience",
-  description: "Accomplished restaurant operations executive with 20+ years managing Fine Dining including Fortune 500 corporate dining, luxury hotels, and the U.S. Open.",
+  name: "Jaslynn Jimenez",
+  role: "Marketing & Accreditation Coordinator | Healthcare Operations Professional",
+  location: "Lyndhurst, NJ",
+  email: "jaslynnjimenez@gmail.com",
+  phone: "(201) 250-6931",
+  tagline: "Healthcare Operations | Marketing Strategy | Quality Assurance & Accreditation Excellence",
+  description: "Creative and results-driven healthcare professional with expertise in marketing coordination, accreditation management, and clinical operations. Proven success in quality assurance, team collaboration, and strategic healthcare initiatives.",
 
   social: {
-    linkedin: "https://www.linkedin.com/in/porfirio-jimenez",
+    linkedin: "https://www.linkedin.com/in/jaslynn-jimenez",
   },
 
   nav: [
@@ -19,130 +19,99 @@ export const siteConfig = {
   ],
 
   companies: [
-    "Goldman Sachs",
-    "UBS",
-    "Barclays Capital",
-    "Ernst & Young",
-    "Lehman Brothers",
-    "Citigroup",
-    "Condé Nast",
-    "New York Times",
-    "Marriott Hotels",
-    "U.S. Open / USTA",
-    "Compass Group",
-    "Restaurant Associates"
+    "181st Urgent Care Center",
+    "Joint Commission",
+    "UCA Standards",
+    "New Jersey City University",
+    "Bergen Community College"
   ],
 
   skills: [
     {
-      category: "Executive Competencies",
+      category: "Healthcare Operations",
       items: [
-        { name: "Operations Management", icon: "briefcase" },
-        { name: "P&L Leadership ($15M+)", icon: "trending-up" },
-        { name: "Multi-Unit Management", icon: "building" },
-        { name: "Team Development", icon: "users" },
+        { name: "Quality Assurance & Compliance", icon: "shield" },
+        { name: "Clinical Operations Support", icon: "activity" },
+        { name: "Accreditation Management", icon: "award" },
+        { name: "Policy Development", icon: "file-text" },
       ]
     },
     {
-      category: "Operational Excellence",
+      category: "Marketing & Engagement",
       items: [
-        { name: "Fortune 500 Dining", icon: "star" },
-        { name: "Luxury Hotel F&B", icon: "hotel" },
-        { name: "VIP Service", icon: "award" },
-        { name: "High-Volume Operations", icon: "activity" },
+        { name: "Marketing Strategy", icon: "trending-up" },
+        { name: "Community Outreach", icon: "users" },
+        { name: "Digital Content Creation", icon: "edit" },
+        { name: "Brand Visibility", icon: "star" },
       ]
     },
     {
-      category: "Specialized Expertise",
+      category: "Professional Competencies",
       items: [
-        { name: "New Property Openings", icon: "rocket" },
-        { name: "Cost Optimization", icon: "dollar-sign" },
-        { name: "Vendor Relations", icon: "handshake" },
-        { name: "Food Safety Compliance", icon: "shield" },
+        { name: "Recruitment & Staffing", icon: "user-plus" },
+        { name: "Bilingual (English/Spanish)", icon: "globe" },
+        { name: "Team Collaboration", icon: "handshake" },
+        { name: "Customer Experience", icon: "smile" },
       ]
     }
   ],
 
   about: {
-    bio: "Accomplished restaurant management professional with 20+ years of progressive leadership experience across Fortune 500 corporate dining, luxury hotel operations, and multi-unit restaurant management. Proven expertise directing high-volume operations exceeding $15M annually, managing prestigious accounts including Goldman Sachs, UBS, Barclays, and the U.S. Open Presidential Suite. Distinguished track record in new property openings, team development, cost optimization, and delivering exceptional service in high-pressure, VIP environments.",
+    bio: "Customer-focused professional with proven success in healthcare operations, marketing coordination, and quality assurance. Combining a solid foundation in clinical psychology with business acumen, I excel at driving accreditation initiatives, community engagement, and operational excellence across multi-site healthcare networks. Creative, charismatic, and detail-oriented with a proven track record in team collaboration, recruitment, and delivering exceptional patient and client experiences in fast-paced environments.",
     metrics: [
-      { label: "Years of Experience", value: "20+" },
-      { label: "Annual Operations", value: "$15M+" },
-      { label: "Team Size Managed", value: "150+" },
-      { label: "Daily Covers", value: "2,000+" },
+      { label: "Years of Experience", value: "7+" },
+      { label: "Locations Coordinated", value: "5+" },
+      { label: "Accreditation Success", value: "100%" },
+      { label: "Languages", value: "2" },
     ]
   },
 
   experience: [
     {
-      title: "Director of Operations",
-      company: "Restaurant Associates/Compass Group",
-      period: "2001-2003",
-      icon: "compassgroup",
-      description: "Directed $15M+ food service operations across Fortune 500 corporate accounts including Goldman Sachs, Barclays Capital, UBS, Ernst & Young, Lehman Brothers, Citigroup, Condé Nast, and NY Times. Managed U.S. Open Presidential Suite at Arthur Ashe Stadium, overseeing VIP hospitality for dignitaries and executives. Led teams of 150+ employees across multiple locations, maintaining 100% contract renewal rate.",
+      title: "Marketing & Accreditation Coordinator",
+      company: "181st Urgent Care Center",
+      location: "New York, NY",
+      period: "2018-Present",
+      icon: "briefcase",
+      description: "Lead comprehensive marketing strategies and accreditation compliance initiatives across a multi-site urgent care network. Spearhead Joint Commission and UCA accreditation efforts while driving brand visibility, community outreach, and patient engagement campaigns. Collaborate cross-functionally to ensure clinical operations meet rigorous state, federal, and organizational standards.",
       highlights: [
-        "Directed $15M+ in annual food service operations",
-        "Managed Fortune 500 accounts: Goldman Sachs, UBS, Barclays Capital, Ernst & Young",
-        "Oversaw U.S. Open Presidential Suite VIP hospitality",
-        "Led teams of 150+ employees across multiple locations",
-        "Maintained 100% contract renewal rate",
-        "Reduced food costs by 15% while enhancing service quality",
-        "Decreased employee turnover by 40% through mentorship programs"
+        "Oversee marketing strategies and brand visibility for multi-site urgent care network",
+        "Lead accreditation efforts ensuring Joint Commission and UCA standards compliance",
+        "Coordinate and analyze quality assurance data, generating actionable leadership reports",
+        "Design educational materials, health campaigns, and digital content to boost patient engagement",
+        "Support staff onboarding, credentialing processes, and peer review documentation",
+        "Represent organization at community events and health fairs, building strategic partnerships",
+        "Deliver executive presentations on accreditation readiness and strategic outreach performance"
       ]
     },
     {
-      title: "Operations Manager",
-      company: "Restaurant Associates",
-      period: "1995-2000",
-      icon: "RestaurantAssociates",
-      description: "Managed corporate dining facilities serving 2,000+ daily meals for financial services firms. Oversaw $8M+ annual budget with full P&L responsibility. Reduced food costs 18% and labor costs 12% through strategic purchasing and scheduling. Coordinated special events and executive dining experiences for C-suite clients.",
+      title: "Recruitment & Staffing Coordinator",
+      company: "181st Urgent Care Center",
+      location: "New York, NY",
+      period: "2018-Present",
+      icon: "users",
+      description: "Drive recruitment and staffing operations across five urgent care locations and affiliated Health Home sites. Manage full-cycle recruitment from candidate sourcing through onboarding, collaborating with department heads to identify staffing needs and optimize hiring processes. Implement retention strategies to reduce turnover and enhance organizational efficiency.",
       highlights: [
-        "Managed operations serving 2,000+ daily meals",
-        "Full P&L responsibility for $8M+ annual budget",
-        "Reduced food costs by 18% through strategic purchasing",
-        "Decreased labor costs by 12% via optimized scheduling",
-        "Coordinated VIP events and executive dining for C-suite clients"
+        "Recruited and hired staff through internal recommendations and community referrals",
+        "Managed and scheduled all candidate interviews across five urgent care locations",
+        "Collaborated with department heads to identify staffing needs and timeline requirements",
+        "Maintained organized candidate records and coordinated seamless onboarding logistics",
+        "Developed HR strategies to improve retention and recruitment efficiency"
       ]
     },
     {
-      title: "Restaurant Manager",
-      company: "Restaurant Associates",
-      period: "1991-1995",
-      icon: "RestaurantAssociates",
-      description: "Recruited from Marriott Hotels to manage high-volume corporate dining operations. Supervised staff of 40+ including sous chefs, line cooks, and service teams. Established quality standards and service protocols that became company benchmarks.",
+      title: "Quality Assistant",
+      company: "181st Urgent Care Center",
+      location: "New York, NY",
+      period: "2017-2018",
+      icon: "shield",
+      description: "Supported Quality Department in improving patient care outcomes and closing care gaps to achieve organizational quality goals. Conducted patient outreach to ensure compliance with follow-up appointments, screenings, and preventive care protocols. Collaborated with clinical and administrative teams to track key performance metrics and maintain accreditation standards.",
       highlights: [
-        "Supervised teams of 40+ culinary and service staff",
-        "Established quality standards adopted company-wide",
-        "Maintained consistently high client satisfaction ratings",
-        "Developed training protocols for new hires"
-      ]
-    },
-    {
-      title: "Restaurant Manager / Opening Specialist",
-      company: "Marriott Hotels",
-      period: "1985-1991",
-      icon: "marriott",
-      description: "Selected for elite task force opening new properties in Princeton, Park Ridge, Hanover, and Marquise Inn NY. Managed $3M+ F&B operations at LaGuardia Airport Hotel including 200+ seat restaurant, 300-room room service, and banquet facilities. Recruited and trained teams of 30-40 staff per opening.",
-      highlights: [
-        "Selected for elite new property opening task force",
-        "Opened 4+ new hotel properties across multiple markets",
-        "Managed $3M+ F&B operations at LaGuardia Airport Hotel",
-        "Oversaw 200+ seat restaurant, 300-room service, banquet operations",
-        "Reduced room service delivery times by 25%",
-        "Built and trained teams of 30-40+ per opening"
-      ]
-    },
-    {
-      title: "Restaurant Manager",
-      company: "City Tacos, Lyndhurst NJ",
-      period: "2012-2022",
-      icon: "store",
-      description: "Managed fast-casual operations with 15-20 staff members. Oversaw inventory management, cost controls, and vendor relations. Maintained perfect health department compliance.",
-      highlights: [
-        "Managed daily operations for fast-casual restaurant",
-        "Oversaw inventory and cost controls",
-        "Maintained perfect health inspection record",
-        "Managed vendor relations and procurement"
+        "Assisted in improving patient care outcomes and closing critical care gaps",
+        "Conducted outreach calls ensuring follow-up appointments and preventive care compliance",
+        "Supported quality improvement initiatives through accurate patient data collection",
+        "Collaborated with teams to track key performance metrics and enhance service delivery",
+        "Contributed to maintaining accreditation and regulatory standards through process audits"
       ]
     }
   ],
